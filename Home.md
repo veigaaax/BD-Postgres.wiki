@@ -60,3 +60,7 @@ Use >> \i 'caminho/do/arquivo/script.sql' >> para rodar um arquivo .sql no banco
 | `\c`             | Conecta a um banco de dados específico.                                     |
 | `pg_dump`        | Realiza backup de um banco de dados.                                         |
 | `pg_restore`     | Restaura um backup de um banco de dados.                                     |
+
+
+
+Lista de Exemplos de Consultas 
